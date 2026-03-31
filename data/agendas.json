@@ -1,0 +1,90 @@
+[
+  {
+    "section": "County Government",
+    "icon": "Gavel",
+    "items": [
+      {
+        "name": "Smith County Commissioners Court",
+        "url": "https://www.smith-county.com/285/Commissioners-Court-Agendas"
+      }
+    ]
+  },
+  {
+    "section": "City Councils",
+    "icon": "Building2",
+    "items": [
+      {
+        "name": "City of Tyler",
+        "url": "https://www.cityoftyler.org/government/government/agendas"
+      },
+      {
+        "name": "City of Whitehouse",
+        "url": "https://whitehouse.civicweb.net/Portal/MeetingTypeList.aspx"
+      },
+      {
+        "name": "City of Lindale",
+        "url": "https://www.lindaletx.gov/AgendaCenter"
+      },
+      {
+        "name": "City of Bullard",
+        "url": "https://www.bullardtexas.net/AgendaCenter"
+      },
+      {
+        "name": "City of Arp",
+        "url": "https://www.cityofarptx.net/city-hall/agendas-minutes/"
+      },
+      {
+        "name": "City of Troup",
+        "url": "https://trouptx.com/agendas2/"
+      },
+      {
+        "name": "City of Winona",
+        "url": "https://www.winonatx.gov/agendas-minutes-ccrs/"
+      }
+    ]
+  },
+  {
+    "section": "School Boards (ISDs)",
+    "icon": "School",
+    "items": [
+      {
+        "name": "Tyler ISD",
+        "url": "https://www.tylerisd.org/documents/about-us/school-board/meeting-%26-workshop-agendas/24124838"
+      },
+      {
+        "name": "Whitehouse ISD",
+        "url": "https://meetings.boardbook.org/Public/Organization/1841"
+      },
+      {
+        "name": "Lindale ISD",
+        "url": "https://www.lindaleeagles.org/school-board"
+      },
+      {
+        "name": "Chapel Hill ISD",
+        "url": "https://meetings.boardbook.org/Public/Organization/1759"
+      },
+      {
+        "name": "Bullard ISD",
+        "url": "https://meetings.boardbook.org/Public/Organization/2490"
+      }
+    ]
+  },
+  {
+    "section": "Special Districts",
+    "icon": "MapPin",
+    "items": [
+      {
+        "name": "Northeast Texas Public Health District",
+        "url": "https://www.mynethealth.org/who-we-are/meet-our-team/board-agendas-and-minutes/"
+      },
+      {
+        "name": "Tyler Junior College Board of Trustees",
+        "url": "https://tjc.edu/about/leadership/board-of-trustees/agendas-reports-minutes/"
+      },
+      {
+        "name": "UT Tyler University Academy",
+        "url": "https://www.uttua.org/district-information/school-board/index.php"
+      }
+    ]
+  }
+]
